@@ -15,11 +15,11 @@ For more information, check our [website](http://www.getmo.com.br).
 + Android Support v7
 + Google Play Services (Ads) 8.1+ 
 
-1. Register your app
+1 Register your app
 
 Create your application [here](http://buscape.instad.com.br/login) (You will need to have an account in order to do that).
 
-2. 
+2 
 
 ##License
 Copyright 2016 Getmo, Inc.
