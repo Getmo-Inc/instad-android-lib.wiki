@@ -7,8 +7,6 @@ The Instad by Getmo Android quickstart demonstrates how to display an interstiti
 
 For more information, check our [website](http://www.getmo.com.br).
 
-##Getting Started
-
 ###Requirements
 
 + Minimum supported version: Android API 11
