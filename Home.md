@@ -1,1 +1,1 @@
-[Getting Started](getting_started)
+[Getting Started](Getting-started)
